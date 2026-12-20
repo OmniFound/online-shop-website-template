@@ -1,0 +1,158 @@
+/* ==========================================================================
+   Home page. Loads after site.css.
+   1. First screen   2. Ranges   3. Best sellers   4. About   5. Reviews
+   6. Journal   7. Visit   8. Small screens
+   ========================================================================== */
+
+/* 1. First screen --------------------------------------------------------- */
+
+/*
+  The heading runs across the top of a block of the page colour.
+  Under it, the opening sentence and the buttons stand beside the photo,
+  and the photo runs off the right edge.
+*/
+.hero {
+  display: grid; grid-template-columns: minmax(21rem, 37fr) minmax(0, 63fr);
+  container-type: inline-size; overflow-x: clip;
+}
+
+.hero__title { grid-column: 1 / -1; padding: clamp(1.4rem, 2.4vw, 2.6rem) var(--gutter) clamp(0.6rem, 1vw, 1rem); }
+
+.hero__intro {
+  display: flex; flex-direction: column; align-items: flex-start; gap: clamp(1.2rem, 1.9vw, 2rem);
+  padding: clamp(1.5rem, 2.6vw, 2.8rem) clamp(1.5rem, 2.8vw, 3rem) clamp(1.5rem, 2.6vw, 2.8rem) var(--gutter);
+}
+.hero__lead { max-width: 30ch; font-size: clamp(1.18rem, 1.62vw, 1.6rem); font-weight: 500; line-height: 1.36; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.hero__rating { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: auto; font-size: 0.95rem; font-weight: 500; }
+
+/*
+  The photo takes the height that is left on the first screen: the screen height, less the header
+  (about 7.4rem) and the heading (about 9rem). It is never taller than the photo's own 3:2 shape.
+*/
+.hero__photo {
+  position: relative; overflow: hidden; background: var(--photo);
+  min-height: clamp(max(22rem, 30vw), calc(100vh - 16.4rem), 42vw);
+  min-height: clamp(max(22rem, 30cqw), calc(100svh - 16.4rem), 42cqw);
+}
+.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* A heading on the left with a line of text on the right. Used above the ranges, the best sellers and the guides. */
+.lede { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem 3rem; }
+.lede p { max-width: 34ch; }
+.lede.pad { padding-bottom: clamp(1.5rem, 3vw, 3rem); }
+
+/* 2. Ranges --------------------------------------------------------------- */
+
+.ranges { padding-top: var(--section); }
+
+/* Four wide tiles, two by two, edge to edge. Each is one link: a square photo and the range name. */
+.ranges__list { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seam); }
+.range { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); height: 100%; background: var(--loom); text-decoration: none; }
+.range__photo { display: block; overflow: hidden; background: var(--photo); }
+.range__photo img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; }
+.range__photo--top img { object-position: 50% 12%; }
+.range__text { display: flex; flex-direction: column; padding: clamp(1.1rem, 2.4vw, 2.6rem); }
+.range__name { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 6.2vw, 6.6rem); line-height: 0.84; }
+.range__about { max-width: 22ch; margin-top: auto; padding-top: 1rem; }
+.range__count { margin-top: 0.25rem; color: var(--peat-soft); }
+.range:hover .range__name { text-decoration: underline; text-decoration-thickness: 3px; }
+
+/* Tiles and cards touch their neighbours, so the focus ring is drawn inside them. */
+.range:focus-visible, .bestsellers .card:focus-visible { outline-offset: -6px; }
+
+/* 3. Best sellers --------------------------------------------------------- */
+
+.bestsellers { padding-top: var(--section); }
+.bestsellers .card picture { display: block; }
+.bestsellers .card__text { padding-bottom: 0.5rem; }
+.card__rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.55rem; padding: 0 1.1rem 1.3rem; font-size: 0.9rem; color: var(--peat-soft); }
+.card__rating .stars { color: var(--peat); }
+
+/* 4. About ---------------------------------------------------------------- */
+
+.about__head { grid-column: 1 / 5; position: sticky; top: 2rem; align-self: start; }
+.about__body { grid-column: 7 / 13; }
+.about__body p { max-width: 58ch; }
+.about__body p + p { margin-top: 1.15rem; }
+.about__body h3 { margin: clamp(2.2rem, 4vw, 4rem) 0 0.6rem; font-size: 1rem; font-weight: 700; }
+.about .facts { max-width: 46rem; }
+.about .facts > div { grid-template-columns: 8.5rem 1fr; }
+.about .facts > div:last-child { border-bottom: 1px solid var(--line); }
+.about .facts dd { min-width: 0; overflow-wrap: anywhere; }
+
+/* 5. Reviews -------------------------------------------------------------- */
+
+.proof__summary { grid-column: 1 / 6; }
+.proof__title { margin-top: 1.2rem; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.9rem, 2.9vw, 2.9rem); line-height: 1; }
+.proof__score { display: block; margin-bottom: 0.14em; font-weight: 900; font-size: clamp(8rem, 19vw, 19rem); line-height: 0.74; letter-spacing: -0.02em; }
+.proof__summary p { max-width: 36ch; margin-top: 1.2rem; }
+
+/* The first quote is set large. The other two sit under it, side by side. */
+.proof__quotes { grid-column: 7 / 13; align-self: end; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 3.4vw, 3.6rem) clamp(1.5rem, 3vw, 3rem); }
+.quote blockquote { quotes: "\201C" "\201D"; }
+.quote blockquote p::before { content: open-quote; }
+.quote blockquote p::after { content: close-quote; }
+.quote figcaption { margin-top: 0.8rem; font-size: 0.9rem; color: var(--peat-soft); }
+.quote--first { grid-column: 1 / -1; padding-bottom: clamp(2rem, 3.4vw, 3.6rem); border-bottom: 2px solid var(--peat); }
+.quote--first blockquote p { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 3.5vw, 3.6rem); line-height: 0.98; text-wrap: balance; }
+.quote--first figcaption { margin-top: 1.2rem; }
+
+/* 6. Journal -------------------------------------------------------------- */
+
+.journal .lede p { max-width: 38ch; }
+
+/* 7. Visit ---------------------------------------------------------------- */
+
+/* The photo of the mill runs to the left edge. The address, hours and phone number are text beside it. */
+.visit { display: grid; grid-template-columns: minmax(0, 60fr) minmax(0, 40fr); }
+.visit__photo { overflow: hidden; background: var(--photo); }
+.visit__photo img { width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.visit__text {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(2.5rem, 4vw, 4.5rem) var(--gutter) clamp(2.5rem, 4vw, 4.5rem) clamp(1.5rem, 4vw, 4.5rem);
+  background: var(--loom);
+}
+.visit__list { display: grid; gap: 1.5rem; margin-top: clamp(1.6rem, 2.8vw, 2.8rem); }
+.visit__list h3 { margin-bottom: 0.2rem; font-size: 1rem; font-weight: 700; }
+.visit__list address { font-style: normal; }
+.visit__phone { display: inline-block; margin: 0.15rem 0 0.3rem; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.4rem, 3.8vw, 3.9rem); line-height: 0.95; text-decoration: none; }
+.visit__phone:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.visit__more { margin-top: 1.8rem; }
+
+/* 8. Small screens -------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  /* One column: the heading, then the sentence and buttons, then the photo. */
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero__title { padding-block: 1rem 0.3rem; }
+  .hero__intro { padding: 1.5rem var(--gutter) 1.6rem; gap: 1.1rem; }
+  .hero__lead { max-width: 36ch; }
+  .hero__actions { width: 100%; }
+  .hero__actions .button { flex: 1 1 9rem; }
+  .hero__rating { margin-top: 0; }
+  .hero__photo { min-height: 0; }
+  .hero__photo img { position: static; aspect-ratio: 3 / 2; }
+
+  .lede { flex-direction: column; align-items: flex-start; }
+
+  .ranges__list { grid-template-columns: minmax(0, 1fr); }
+  .range { grid-template-columns: minmax(0, 36%) minmax(0, 1fr); }
+  .range__text { padding: 0.9rem 1rem 1rem; }
+  .range__about { padding-top: 0.5rem; font-size: 0.95rem; }
+  .range__count { font-size: 0.95rem; }
+
+  .about__head, .about__body, .proof__summary, .proof__quotes { grid-column: 1 / -1; }
+  .about__head { position: static; }
+  .about__body { margin-top: 1.6rem; }
+  .about .facts > div { grid-template-columns: 6.5rem 1fr; }
+
+  .proof__quotes { grid-template-columns: minmax(0, 1fr); margin-top: 2.6rem; }
+
+  .visit { grid-template-columns: minmax(0, 1fr); }
+  .visit__text { padding: 3rem var(--gutter); }
+}
+
+@media (max-width: 599px) {
+  .hero__photo img { aspect-ratio: 4 / 3; }
+}

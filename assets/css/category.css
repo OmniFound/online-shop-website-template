@@ -1,0 +1,141 @@
+/* ==========================================================================
+   Category page. Loads after site.css.
+   1. Heading and intro   2. Count and sort   3. Product cards   4. Page links
+   5. Buying guide   6. Comparison table   7. Sibling ranges   8. Small screens
+   ========================================================================== */
+
+/* 1. Heading and intro ---------------------------------------------------- */
+
+/* The top of the page is one block of the page colour, edge to edge. */
+.range { overflow: hidden; padding-bottom: clamp(1.8rem, 2.9vw, 3rem); }
+.range .breadcrumb [aria-current] { color: inherit; }
+
+.range__title { padding: clamp(0.9rem, 1.6vw, 1.7rem) var(--gutter) clamp(1.2rem, 2vw, 2.1rem); }
+
+.range__intro { align-items: start; padding-inline: var(--gutter); }
+.range__lead { grid-column: 1 / 8; max-width: 45ch; font-size: 1.2em; line-height: 1.45; }
+
+.narrow { grid-column: 8 / 13; }
+.narrow__label { margin-bottom: 0.7rem; font-weight: 600; }
+.narrow ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.narrow a { display: block; padding: 0.6rem 0.95rem; border: 2px solid currentColor; border-radius: var(--radius); font-weight: 600; text-decoration: none; }
+.narrow a:hover { background: var(--on-tone); border-color: var(--on-tone); color: var(--tone); }
+
+/* 2. Count and sort ------------------------------------------------------- */
+
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem 2rem; padding: 0.85rem var(--gutter); }
+.toolbar__count { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.55rem, 2.3vw, 2.25rem); line-height: 1; }
+
+.sort { display: flex; align-items: center; gap: 0.6rem; }
+.sort label { font-size: 0.98rem; font-weight: 600; }
+.sort select { padding: 0.6rem 0.7rem; background: var(--loom); border: 2px solid var(--peat); border-radius: var(--radius); font-weight: 500; cursor: pointer; }
+.sort .button { padding: 0.6rem 1.1rem; font-size: 1rem; }
+
+/* 3. Product cards -------------------------------------------------------- */
+
+/*
+  The link is the product name only, so that is what search engines read as its text.
+  Its ::after covers the card, so the whole card can still be clicked.
+*/
+.product-card { position: relative; display: flex; flex-direction: column; }
+.product-card .card__text { padding-bottom: 0.45rem; }
+.product-card .card__name a { text-decoration: none; }
+.product-card .card__name a::after { content: ""; position: absolute; inset: 0; }
+.product-card .card__name a:focus-visible { outline: none; }
+.product-card .card__name a:focus-visible::after { outline: 3px solid var(--peat); outline-offset: -3px; }
+.card__colour { display: block; }
+
+.card__rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.5rem; margin-top: auto; padding: 0 1.1rem 1.25rem; font-size: 0.9rem; font-weight: 500; }
+
+/* 4. Page links ----------------------------------------------------------- */
+
+.pages { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; padding: clamp(1.4rem, 2.6vw, 2.6rem) var(--gutter); border-bottom: 1px solid var(--line); }
+.pages__where { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.55rem, 2.3vw, 2.25rem); line-height: 1; }
+.pages ol { display: flex; gap: 0.4rem; }
+.pages ol a { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; border: 2px solid var(--peat); border-radius: var(--radius); font-weight: 700; text-decoration: none; }
+.pages ol a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.pages ol a[aria-current] { background: var(--peat); color: var(--fleece); }
+.pages .button { margin-left: auto; }
+
+/* 5. Buying guide --------------------------------------------------------- */
+
+/* The photo runs to the left edge of the screen. The text sits beside it. */
+.guide { padding-block: var(--section); }
+.guide > .h2 { padding-inline: var(--gutter); }
+.guide__grid { align-items: start; margin-top: clamp(2rem, 4vw, 4rem); padding-right: var(--gutter); }
+
+.guide__photo { grid-column: 1 / 8; }
+.guide__photo img { aspect-ratio: 5 / 4; object-fit: cover; }
+.guide__photo figcaption { padding-left: var(--gutter); }
+
+.guide__text { grid-column: 8 / 13; }
+.guide__text .h3:not(:first-child) { margin-top: 1.7rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.guide__text p { max-width: 46ch; margin-top: 0.7rem; }
+
+/* 6. Comparison table ----------------------------------------------------- */
+
+.compare .table-wrap { margin-top: clamp(2rem, 4vw, 4rem); }
+.compare .table { table-layout: fixed; }
+.compare .table caption { caption-side: bottom; margin: 1rem 0 0; font-weight: 400; color: var(--peat-soft); }
+.compare .table th:first-child { width: 16%; }
+.compare .table thead th { padding-top: 0; border-top: 0; vertical-align: bottom; }
+.compare .table thead th + th { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.55rem, 2.6vw, 2.6rem); line-height: 1; }
+.compare .table tbody tr:first-child > * { border-top: 2px solid var(--peat); }
+.compare .table tbody th { color: var(--peat-soft); font-weight: 500; }
+.compare .table tbody th, .compare .table td { padding-block: 0.95rem; }
+
+/* A sample of each weave in the page colour, drawn in CSS. The herringbone one is .weave from site.css. */
+.swatch { --c: var(--tone); --w: 16px; --yarn: #f3eee2; --h: clamp(3.6rem, 5.6vw, 5.6rem); --band: calc(var(--h) / 2.5); display: block; height: var(--h); margin-bottom: 0.9rem; }
+.swatch--stripe { background: linear-gradient(var(--c) 50%, var(--yarn) 0) 0 0 / 100% var(--band); }
+.swatch--check {
+  --half: color-mix(in srgb, var(--c) 62%, transparent);
+  background-color: var(--yarn);
+  background-image: linear-gradient(90deg, var(--half) 50%, transparent 0), linear-gradient(var(--half) 50%, transparent 0);
+  background-size: var(--band) var(--band);
+}
+
+/* 7. Sibling ranges ------------------------------------------------------- */
+
+/* Four equal tiles on the .cards grid: one in the page colour with the heading, then three photos. */
+.more__list { display: contents; }
+.more__head { display: flex; flex-direction: column; justify-content: flex-end; gap: 0.9rem; padding: clamp(1.2rem, 2.4vw, 2.4rem); }
+.more__title { font-family: var(--font-display); font-weight: 900; font-size: clamp(2rem, 3.7vw, 3.9rem); line-height: 0.88; text-wrap: balance; }
+.more__head p { max-width: 24ch; }
+
+/* 8. Small screens -------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  .range__lead, .narrow { grid-column: 1 / -1; }
+  .range__lead { font-size: 1.1em; }
+  .narrow { margin-top: 1.4rem; }
+  .narrow a { padding: 0.7rem 0.9rem; }
+
+  .toolbar { padding-block: 1rem; }
+  .sort { flex: 1 1 100%; }
+  .sort select { flex: 1; min-width: 0; padding-block: 0.7rem; }
+  .sort .button { padding-block: 0.7rem; }
+
+  .product-card .card__text { padding: 0.8rem 0.8rem 0.4rem; }
+  .card__rating { gap: 0.2rem 0.4rem; padding: 0 0.8rem 1rem; font-size: 0.84rem; }
+
+  .pages .button { flex: 1 1 100%; margin-left: 0; }
+
+  .guide__grid { padding-right: 0; }
+  .guide__photo, .guide__text { grid-column: 1 / -1; }
+  .guide__photo img { aspect-ratio: 3 / 2; }
+  .guide__photo figcaption { padding-right: var(--gutter); }
+  .guide__text { margin-top: 2rem; padding-inline: var(--gutter); }
+
+  /* Three short lines read better than two full ones at this width. */
+  .compare .h2 { max-width: 8em; }
+
+  /* The table keeps all four columns on a phone, so the three weaves can still be read side by side. */
+  .compare .table { min-width: 21rem; font-size: 0.86rem; }
+  .compare .table th:first-child { width: 3.9rem; }
+  .compare .table th, .compare .table td { padding-right: 0.5rem; }
+  .compare .table tbody th, .compare .table td { padding-block: 0.7rem; }
+  .compare .table thead th + th { font-size: 1.05rem; }
+  .swatch { --w: 12px; --h: 3rem; margin-bottom: 0.7rem; }
+
+  .more__head { padding: 1.1rem; }
+}

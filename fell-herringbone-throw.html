@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en-GB" data-tone="gorse">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: the title leads with the product name, then what it is, then the brand. Keep it under about 60 characters. -->
+  <title>Fell Herringbone Throw | British Lambswool Throw | Harrowfell</title>
+
+  <!-- SEO: the description says what it is, the options, the price and the two things buyers check first. About 150 characters. -->
+  <meta name="description" content="A British lambswool throw in a herringbone weave, woven in Yorkshire. Four colours, two sizes, from £95. Free UK delivery and 60-day returns.">
+
+  <!-- SEO: one canonical address for the product. Colour and size choices add ?variant= to the address, and they all point back here. -->
+  <link rel="canonical" href="https://harrowfell.example/products/fell-herringbone-throw">
+
+  <!-- SEO: lets Google and AI answers show the large product photo and a full text snippet. -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <!-- Sharing cards for social and messaging apps. -->
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Harrowfell">
+  <meta property="og:title" content="Fell Herringbone Throw | British Lambswool Throw">
+  <meta property="og:description" content="A British lambswool throw in a herringbone weave, woven in Yorkshire. Four colours, two sizes, from £95.">
+  <meta property="og:url" content="https://harrowfell.example/products/fell-herringbone-throw">
+  <meta property="og:image" content="https://harrowfell.example/assets/img/throw-gorse-1024.webp">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1536">
+  <meta property="og:image:alt" content="Fell herringbone throw in Gorse yellow, folded, with a twisted fringe">
+  <meta property="product:price:amount" content="95.00">
+  <meta property="product:price:currency" content="GBP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#EDE7D9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e2b21c'/%3E%3Cpath d='M11 6.5v19M21 6.5v19M11 16h10' fill='none' stroke='%23231e18' stroke-width='5'/%3E%3C/svg%3E">
+
+  <!-- Speed: the main product photo is the largest thing on screen, so the browser is told to fetch it first. -->
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+        imagesrcset="assets/img/throw-gorse-640.avif 640w, assets/img/throw-gorse-1024.avif 1024w"
+        imagesizes="(min-width: 900px) 31vw, 82vw">
+
+  <!-- Speed: the fonts are files of this site, so no other server is asked. The main two are fetched early. font-display: swap shows text straight away. -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/big-shoulders-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/product.css">
+
+  <!--
+    SEO: structured data. One block describes the product and every colour and size as its own
+    variant with a price, stock, delivery and returns. It must match what is visible on the page.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://harrowfell.example/" },
+          { "@type": "ListItem", "position": 2, "name": "Throws", "item": "https://harrowfell.example/collections/throws" },
+          { "@type": "ListItem", "position": 3, "name": "Fell herringbone throw", "item": "https://harrowfell.example/products/fell-herringbone-throw" }
+        ]
+      },
+      {
+        "@type": "OfferShippingDetails",
+        "@id": "https://harrowfell.example/#uk-delivery",
+        "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "GBP" },
+        "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "GB" },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+          "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY" }
+        }
+      },
+      {
+        "@type": "MerchantReturnPolicy",
+        "@id": "https://harrowfell.example/#returns",
+        "applicableCountry": "GB",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 60,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      },
+      {
+        "@type": "ProductGroup",
+        "@id": "https://harrowfell.example/products/fell-herringbone-throw#product",
+        "name": "Fell herringbone throw",
+        "description": "A 100% British lambswool throw in a herringbone weave, woven at the Harrowfell mill in Yorkshire. Two sizes and four colours.",
+        "url": "https://harrowfell.example/products/fell-herringbone-throw",
+        "brand": { "@type": "Brand", "name": "Harrowfell" },
+        "productGroupID": "FELL-THROW",
+        "variesBy": ["https://schema.org/color", "https://schema.org/size"],
+        "material": "Lambswool",
+        "pattern": "Herringbone",
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "bestRating": "5", "reviewCount": "212" },
+        "review": [
+          { "@type": "Review", "name": "Softer than I expected from wool", "datePublished": "2026-12-02", "author": { "@type": "Person", "name": "Priya S." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "I was worried it would itch. It does not. It has been on the sofa every night since it came, and the colour is exactly as shown." },
+          { "@type": "Review", "name": "Bought one, then a second", "datePublished": "2026-11-18", "author": { "@type": "Person", "name": "Daniel R." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Heavy in a good way and the fringe is neatly finished. The first was for us and the second went to my mother for her birthday." },
+          { "@type": "Review", "name": "Lovely, a little darker than the photo", "datePublished": "2026-10-27", "author": { "@type": "Person", "name": "Hannah W." }, "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "reviewBody": "The Tarn is a little deeper in real life than on my screen. I kept it because the quality is so good." }
+        ],
+        "hasVariant": [
+          { "@type": "Product", "sku": "FELL-GOR-130", "name": "Fell herringbone throw, Gorse, 130 × 180 cm", "color": "Gorse", "size": "130 × 180 cm", "image": "https://harrowfell.example/assets/img/throw-gorse-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=gorse-throw", "priceCurrency": "GBP", "price": "95.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-GOR-180", "name": "Fell herringbone throw, Gorse, 180 × 230 cm", "color": "Gorse", "size": "180 × 230 cm", "image": "https://harrowfell.example/assets/img/throw-gorse-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=gorse-double", "priceCurrency": "GBP", "price": "145.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-MOS-130", "name": "Fell herringbone throw, Moss, 130 × 180 cm", "color": "Moss", "size": "130 × 180 cm", "image": "https://harrowfell.example/assets/img/throw-moss-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=moss-throw", "priceCurrency": "GBP", "price": "95.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-MOS-180", "name": "Fell herringbone throw, Moss, 180 × 230 cm", "color": "Moss", "size": "180 × 230 cm", "image": "https://harrowfell.example/assets/img/throw-moss-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=moss-double", "priceCurrency": "GBP", "price": "145.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-TAR-130", "name": "Fell herringbone throw, Tarn, 130 × 180 cm", "color": "Tarn", "size": "130 × 180 cm", "image": "https://harrowfell.example/assets/img/throw-tarn-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=tarn-throw", "priceCurrency": "GBP", "price": "95.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-TAR-180", "name": "Fell herringbone throw, Tarn, 180 × 230 cm", "color": "Tarn", "size": "180 × 230 cm", "image": "https://harrowfell.example/assets/img/throw-tarn-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=tarn-double", "priceCurrency": "GBP", "price": "145.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-HEA-130", "name": "Fell herringbone throw, Heather, 130 × 180 cm", "color": "Heather", "size": "130 × 180 cm", "image": "https://harrowfell.example/assets/img/throw-heather-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=heather-throw", "priceCurrency": "GBP", "price": "95.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } },
+          { "@type": "Product", "sku": "FELL-HEA-180", "name": "Fell herringbone throw, Heather, 180 × 230 cm", "color": "Heather", "size": "180 × 230 cm", "image": "https://harrowfell.example/assets/img/throw-heather-1024.webp", "offers": { "@type": "Offer", "url": "https://harrowfell.example/products/fell-herringbone-throw?variant=heather-double", "priceCurrency": "GBP", "price": "145.00", "priceValidUntil": "2027-12-31", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition", "shippingDetails": { "@id": "https://harrowfell.example/#uk-delivery" }, "hasMerchantReturnPolicy": { "@id": "https://harrowfell.example/#returns" } } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- SEO: the same questions and answers that are visible lower down the page, word for word. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Is lambswool itchy?", "acceptedAnswer": { "@type": "Answer", "text": "Lambswool is finer than standard wool, so most people find it soft against the skin. The Fell throw is brushed once after weaving to make it softer still. If you react to all wool it may still not suit you, and you have 60 days to send it back." } },
+      { "@type": "Question", "name": "How do I wash the Fell throw?", "acceptedAnswer": { "@type": "Answer", "text": "Air it first. Wool resists smells and rarely needs washing. When it does, hand wash in cool water with a wool detergent, press the water out in a towel and dry it flat. Do not tumble dry." } },
+      { "@type": "Question", "name": "What size is the Fell throw?", "acceptedAnswer": { "@type": "Answer", "text": "The Throw is 130 × 180 cm and the Double is 180 × 230 cm. The Throw suits a sofa or the foot of a bed. The Double covers a double bed." } },
+      { "@type": "Question", "name": "Where is the Fell throw made?", "acceptedAnswer": { "@type": "Answer", "text": "Every Fell throw is woven at the Harrowfell mill in the Yorkshire Dales, from British lambswool spun in Bradford." } },
+      { "@type": "Question", "name": "How long does delivery take?", "acceptedAnswer": { "@type": "Answer", "text": "UK orders arrive within 2 working days by tracked courier, and delivery is free on orders over £60. Next-day delivery is £4.95." } },
+      { "@type": "Question", "name": "Can I return the throw?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You have 60 days to return it for a full refund, and UK returns are free." } }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the product</a>
+
+  <!-- One star shape, reused everywhere a rating is shown. -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.8z"/></symbol>
+  </svg>
+
+  <div class="selvedge" aria-hidden="true"></div>
+
+  <div class="ticker" role="region" aria-label="Shop notices">
+    <div class="ticker__track">
+      <p class="ticker__group">
+        <span>Free UK delivery on orders over £60</span>
+        <span>60 days to change your mind</span>
+        <span>Woven in Yorkshire since 1887</span>
+        <span>Repairs at the mill for as long as you own it</span>
+      </p>
+      <p class="ticker__group" aria-hidden="true">
+        <span>Free UK delivery on orders over £60</span>
+        <span>60 days to change your mind</span>
+        <span>Woven in Yorkshire since 1887</span>
+        <span>Repairs at the mill for as long as you own it</span>
+      </p>
+    </div>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Harrowfell home">Harrowfell</a>
+
+    <!-- SEO: plain text links to the main collections, in the HTML, on every page. -->
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul role="list">
+        <li><a href="throws.html">Throws</a></li>
+        <li><a href="blankets.html">Blankets</a></li>
+        <li><a href="cushions.html">Cushions</a></li>
+        <li><a href="scarves.html">Scarves</a></li>
+        <li><a href="about.html">The mill</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__tools">
+      <a class="header__tool header__tool--wide" href="search.html">Search</a>
+      <a class="header__tool header__tool--wide" href="account.html">Account</a>
+      <a class="header__tool" href="basket.html">Basket (<span data-basket-count>0</span>)</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="product">
+      <div class="product__media">
+        <!-- SEO: breadcrumb links the product up to its collection. It matches the BreadcrumbList data above. -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="throws.html">Throws</a></li>
+            <li><span aria-current="page">Fell herringbone throw</span></li>
+          </ol>
+        </nav>
+
+        <!-- SEO: one H1, and it is the product name. -->
+        <h1 class="product__title h1">Fell herringbone throw</h1>
+
+      <!--
+        Images: real width and height on every image so nothing jumps while loading,
+        modern formats first, alt text that says what is in the picture.
+        Only the first two load straight away. The rest wait until they are near the screen.
+      -->
+      <ul class="gallery" role="list" aria-label="Product photos">
+        <li class="gallery__item">
+          <picture>
+            <source type="image/avif" data-variant-image srcset="assets/img/throw-gorse-640.avif 640w, assets/img/throw-gorse-1024.avif 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <source type="image/webp" data-variant-image srcset="assets/img/throw-gorse-640.webp 640w, assets/img/throw-gorse-1024.webp 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <img data-variant-image data-variant-alt src="assets/img/throw-gorse-1024.webp" width="1024" height="1536" alt="Fell herringbone throw in Gorse, folded, with a twisted fringe" fetchpriority="high" decoding="async">
+          </picture>
+        </li>
+        <li class="gallery__item">
+          <picture>
+            <source type="image/avif" srcset="assets/img/throw-armchair-640.avif 640w, assets/img/throw-armchair-1024.avif 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <source type="image/webp" srcset="assets/img/throw-armchair-640.webp 640w, assets/img/throw-armchair-1024.webp 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <img src="assets/img/throw-armchair-1024.webp" width="1024" height="1536" alt="The throw in Gorse draped over a linen armchair beside a window" decoding="async">
+          </picture>
+        </li>
+        <li class="gallery__item">
+          <picture>
+            <source type="image/avif" srcset="assets/img/throw-weave-detail-640.avif 640w, assets/img/throw-weave-detail-1024.avif 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <source type="image/webp" srcset="assets/img/throw-weave-detail-640.webp 640w, assets/img/throw-weave-detail-1024.webp 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <img src="assets/img/throw-weave-detail-1024.webp" width="1024" height="1536" alt="Close-up of the herringbone weave and twisted fringe" loading="lazy" decoding="async">
+          </picture>
+        </li>
+        <li class="gallery__item">
+          <picture>
+            <source type="image/avif" srcset="assets/img/throw-stack-640.avif 640w, assets/img/throw-stack-1024.avif 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <source type="image/webp" srcset="assets/img/throw-stack-640.webp 640w, assets/img/throw-stack-1024.webp 1024w" sizes="(min-width: 900px) 31vw, 82vw">
+            <img src="assets/img/throw-stack-1024.webp" width="1024" height="1536" alt="Four folded throws stacked on a stool: Gorse, Moss, Tarn and Heather" loading="lazy" decoding="async">
+          </picture>
+        </li>
+        <li class="gallery__item gallery__item--wide">
+          <picture>
+            <source type="image/avif" srcset="assets/img/band-fell-768.avif 768w, assets/img/band-fell-1536.avif 1536w" sizes="(min-width: 900px) 62vw, 82vw">
+            <source type="image/webp" srcset="assets/img/band-fell-768.webp 768w, assets/img/band-fell-1536.webp 1536w" sizes="(min-width: 900px) 62vw, 82vw">
+            <img src="assets/img/band-fell-1536.webp" width="1536" height="1024" alt="The throw in Gorse laid over a dry stone wall on a Yorkshire fell" loading="lazy" decoding="async">
+          </picture>
+        </li>
+      </ul>
+      </div>
+
+      <div class="buy tone">
+        <a class="rating" href="#reviews">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+          </span>
+          <span>4.8 out of 5 from 212 reviews</span>
+        </a>
+
+        <p class="price"><span data-price>£95</span> <small>Free UK delivery</small></p>
+
+        <!-- SEO: the first sentence says what the product is, what it is made of and where. AI answers lift this line. -->
+        <p class="buy__lead">A herringbone throw in pure British lambswool, woven at our mill in the Yorkshire Dales. Soft enough for bare skin, heavy enough to stay put on the sofa.</p>
+
+        <!-- The options are real form controls, so they work with a keyboard, a screen reader and without JavaScript. -->
+        <form class="buy__form" action="/basket/add" method="post" data-product-form>
+          <fieldset class="option">
+            <legend>Colour: <span data-colour-name>Gorse</span></legend>
+            <div class="shades">
+              <label class="shade"><input type="radio" name="colour" value="gorse" data-label="Gorse" checked><span class="shade__chip weave" style="--c: var(--gorse)"></span><span class="shade__name">Gorse</span></label>
+              <label class="shade"><input type="radio" name="colour" value="moss" data-label="Moss"><span class="shade__chip weave" style="--c: var(--moss)"></span><span class="shade__name">Moss</span></label>
+              <label class="shade"><input type="radio" name="colour" value="tarn" data-label="Tarn"><span class="shade__chip weave" style="--c: var(--tarn)"></span><span class="shade__name">Tarn</span></label>
+              <label class="shade"><input type="radio" name="colour" value="heather" data-label="Heather"><span class="shade__chip weave" style="--c: var(--heather)"></span><span class="shade__name">Heather</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="option">
+            <legend>Size</legend>
+            <div class="sizes">
+              <label class="size"><input type="radio" name="size" value="throw" data-label="Throw" data-price-value="95" checked><span class="size__card"><strong>Throw</strong><span>130 × 180 cm, £95</span></span></label>
+              <label class="size"><input type="radio" name="size" value="double" data-label="Double" data-price-value="145"><span class="size__card"><strong>Double</strong><span>180 × 230 cm, £145</span></span></label>
+            </div>
+          </fieldset>
+
+          <div class="buy__row">
+            <div class="qty">
+              <button type="button" data-qty="-1" aria-label="One fewer">−</button>
+              <input type="number" name="quantity" value="1" min="1" max="10" inputmode="numeric" aria-label="Quantity">
+              <button type="button" data-qty="1" aria-label="One more">+</button>
+            </div>
+            <button class="add" type="submit" data-add><span data-add-label>Add to basket</span><span data-total>£95</span></button>
+          </div>
+          <p class="visually-hidden" role="status" aria-live="polite" data-status></p>
+        </form>
+
+        <ul class="promises" role="list">
+          <li>In stock. Sent from the mill within 1 working day</li>
+          <li>Free UK delivery, and 60 days to return it free</li>
+          <li>Mended at the mill for as long as you own it</li>
+        </ul>
+      </div>
+    </div>
+
+    <!--
+      SEO: the written description. The first paragraph answers "what is this?" in full sentences
+      with the material, size, weight and origin. The key facts repeat the same details as a list,
+      which is the form search engines and AI answers read most easily.
+    -->
+    <section class="section cols describe" aria-labelledby="describe-heading">
+      <div class="describe__copy">
+        <h2 class="h2" id="describe-heading">A lambswool throw made to be used every day</h2>
+        <p class="lead">The Fell is a 100% British lambswool throw in a herringbone weave, made at the Harrowfell mill in Yorkshire. It measures 130 × 180 cm, weighs about 1.1 kg and comes in four colours taken from the fell above the mill: Gorse, Moss, Tarn and Heather.</p>
+        <p>Lambswool is the first shearing from a young sheep, so the fibres are finer and softer than standard wool. We weave it at 480 grams per square metre, which is dense enough to keep the heat in and light enough to fold over the arm of a chair.</p>
+        <p>Each throw is washed in soft Dales water and brushed once, so it arrives soft and gets softer with use. The short twisted fringe is finished by hand.</p>
+      </div>
+      <div class="describe__facts">
+        <h3>Key facts</h3>
+        <dl class="facts">
+          <div><dt>Material</dt><dd>100% British lambswool</dd></div>
+          <div><dt>Weave</dt><dd>Herringbone twill</dd></div>
+          <div><dt>Weight</dt><dd>480 gsm, about 1.1 kg</dd></div>
+          <div><dt>Sizes</dt><dd>130&nbsp;×&nbsp;180&nbsp;cm and 180&nbsp;×&nbsp;230&nbsp;cm</dd></div>
+          <div><dt>Made in</dt><dd>Yorkshire, England</dd></div>
+          <div><dt>Care</dt><dd>Cool hand wash or dry clean</dd></div>
+          <div><dt>Repairs</dt><dd>Free at the mill</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="mill-heading">
+      <div class="split__image">
+        <picture>
+          <source type="image/avif" srcset="assets/img/mill-loom-640.avif 640w, assets/img/mill-loom-1024.avif 1024w" sizes="(min-width: 900px) 50vw, 100vw">
+          <source type="image/webp" srcset="assets/img/mill-loom-640.webp 640w, assets/img/mill-loom-1024.webp 1024w" sizes="(min-width: 900px) 50vw, 100vw">
+          <img src="assets/img/mill-loom-1024.webp" width="1024" height="1536" alt="A weaver's hands setting the warp threads on a loom at the Harrowfell mill" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="split__text tone">
+        <h2 class="split__statement reveal" id="mill-heading">Spun, dyed and woven within twelve miles of the mill.</h2>
+        <p class="reveal">The fleece comes from farms in the Dales, the yarn is spun in Bradford and every throw is woven on our own looms. Keeping it close means we know who made each part, and we can mend what we make.</p>
+        <!-- SEO: a link in the body copy to a related guide, with words that say where it goes. -->
+        <p class="reveal"><a class="link" href="how-a-wool-throw-is-made.html">See how the Fell throw is made</a></p>
+      </div>
+    </section>
+
+    <!--
+      SEO: care, delivery and returns sit on the product page itself, not only on a policy page.
+      They are native <details> elements, so the text is in the HTML whether or not it is open.
+    -->
+    <section class="section cols details" aria-labelledby="details-heading">
+      <div class="details__head">
+        <h2 class="h2" id="details-heading">Care, delivery and returns</h2>
+      </div>
+      <div class="details__list">
+        <details class="accordion" open>
+          <summary>Materials and care</summary>
+          <div class="accordion__body">
+            <p>100% British lambswool: an undyed cream yarn woven with a dyed yarn. Wool cleans itself better than most fabrics, so air the throw outdoors before you think about washing it.</p>
+            <p>When it does need a wash, use cool water and a wool detergent, press the water out in a towel and dry it flat. Do not tumble dry. Our guide on <a href="how-to-wash-a-wool-blanket.html">how to wash a wool blanket</a> has the full method.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>Delivery</summary>
+          <div class="accordion__body">
+            <p>UK delivery is free on orders over £60 and arrives within 2 working days by tracked courier. Orders placed before 1pm on a working day leave the mill the same day. Next-day delivery is £4.95.</p>
+            <p>We also send to Ireland, the EU and the US. The price is shown at checkout before you pay.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>Returns</summary>
+          <div class="accordion__body">
+            <p>You have 60 days to return the throw for a full refund, and UK returns are free. It needs to be unwashed and in the condition it arrived in. The <a href="returns.html">returns page</a> has the label and the steps.</p>
+          </div>
+        </details>
+        <details class="accordion">
+          <summary>Which size to choose</summary>
+          <div class="accordion__body">
+            <p>The Throw is 130 × 180 cm. It suits one person on a sofa, or the foot of a bed. The Double is 180 × 230 cm. It covers a double bed, or two people on a sofa.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SEO: real reviews in the page HTML, with names and dates. They match the rating and review data above. -->
+    <section class="section section--loom cols reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="reviews__summary">
+        <h2 class="h2" id="reviews-heading">Rated 4.8 out of 5 by 212 buyers</h2>
+        <ol class="bars" role="list" aria-label="How buyers rated it">
+          <li><span>5 stars</span><span class="bar"><i style="--pct: 84%"></i></span><span>178</span></li>
+          <li><span>4 stars</span><span class="bar"><i style="--pct: 11%"></i></span><span>24</span></li>
+          <li><span>3 stars</span><span class="bar"><i style="--pct: 3%"></i></span><span>6</span></li>
+          <li><span>2 stars</span><span class="bar"><i style="--pct: 1.5%"></i></span><span>3</span></li>
+          <li><span>1 star</span><span class="bar"><i style="--pct: 0.5%"></i></span><span>1</span></li>
+        </ol>
+        <p class="reviews__more"><a class="link" href="fell-herringbone-throw-reviews.html">Read all 212 reviews</a></p>
+      </div>
+      <div class="reviews__list">
+        <article class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <h3>Softer than I expected from wool</h3>
+          <p>I was worried it would itch. It does not. It has been on the sofa every night since it came, and the colour is exactly as shown.</p>
+          <footer>Priya S., Leeds. <time datetime="2026-12-02">2 December 2026</time>. Verified buyer. Bought the Throw in Gorse.</footer>
+        </article>
+        <article class="review">
+          <span class="stars" role="img" aria-label="5 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <h3>Bought one, then a second</h3>
+          <p>Heavy in a good way and the fringe is neatly finished. The first was for us and the second went to my mother for her birthday.</p>
+          <footer>Daniel R., Bristol. <time datetime="2026-11-18">18 November 2026</time>. Verified buyer. Bought the Double in Moss.</footer>
+        </article>
+        <article class="review">
+          <span class="stars" role="img" aria-label="4 out of 5 stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg class="is-empty"><use href="#star"/></svg></span>
+          <h3>Lovely, a little darker than the photo</h3>
+          <p>The Tarn is a little deeper in real life than on my screen. I kept it because the quality is so good.</p>
+          <footer>Hannah W., Edinburgh. <time datetime="2026-10-27">27 October 2026</time>. Verified buyer. Bought the Throw in Tarn.</footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEO: the questions buyers actually ask, each answered in the first sentence. Matches the FAQ data above. -->
+    <section class="section faq" aria-labelledby="faq-heading">
+      <h2 class="h2" id="faq-heading">Questions about the Fell throw</h2>
+      <div class="faq__list">
+        <div>
+          <details class="accordion">
+            <summary>Is lambswool itchy?</summary>
+            <div class="accordion__body"><p>Lambswool is finer than standard wool, so most people find it soft against the skin. The Fell throw is brushed once after weaving to make it softer still. If you react to all wool it may still not suit you, and you have 60 days to send it back.</p></div>
+          </details>
+          <details class="accordion">
+            <summary>How do I wash the Fell throw?</summary>
+            <div class="accordion__body"><p>Air it first. Wool resists smells and rarely needs washing. When it does, hand wash in cool water with a wool detergent, press the water out in a towel and dry it flat. Do not tumble dry.</p></div>
+          </details>
+          <details class="accordion">
+            <summary>What size is the Fell throw?</summary>
+            <div class="accordion__body"><p>The Throw is 130 × 180 cm and the Double is 180 × 230 cm. The Throw suits a sofa or the foot of a bed. The Double covers a double bed.</p></div>
+          </details>
+        </div>
+        <div>
+          <details class="accordion">
+            <summary>Where is the Fell throw made?</summary>
+            <div class="accordion__body"><p>Every Fell throw is woven at the Harrowfell mill in the Yorkshire Dales, from British lambswool spun in Bradford.</p></div>
+          </details>
+          <details class="accordion">
+            <summary>How long does delivery take?</summary>
+            <div class="accordion__body"><p>UK orders arrive within 2 working days by tracked courier, and delivery is free on orders over £60. Next-day delivery is £4.95.</p></div>
+          </details>
+          <details class="accordion">
+            <summary>Can I return the throw?</summary>
+            <div class="accordion__body"><p>Yes. You have 60 days to return it for a full refund, and UK returns are free.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO: links to related products, as plain links with the product name as the link text. -->
+    <section class="related" aria-labelledby="related-heading">
+      <h2 class="h2" id="related-heading">Goes with the Fell throw</h2>
+      <ul class="cards" role="list">
+        <li><a class="card" href="fell-herringbone-cushion.html">
+          <img src="assets/img/related-cushion-800.webp" srcset="assets/img/related-cushion-400.webp 400w, assets/img/related-cushion-800.webp 800w" sizes="(min-width: 900px) 25vw, 50vw" width="800" height="800" alt="Fell herringbone cushion in Moss" loading="lazy" decoding="async">
+          <span class="card__text"><span class="card__name">Fell herringbone cushion</span><span class="card__price">£48</span></span>
+        </a></li>
+        <li><a class="card" href="fell-lambswool-scarf.html">
+          <img src="assets/img/related-scarf-800.webp" srcset="assets/img/related-scarf-400.webp 400w, assets/img/related-scarf-800.webp 800w" sizes="(min-width: 900px) 25vw, 50vw" width="800" height="800" alt="Fell lambswool scarf in Tarn" loading="lazy" decoding="async">
+          <span class="card__text"><span class="card__name">Fell lambswool scarf</span><span class="card__price">£42</span></span>
+        </a></li>
+        <li><a class="card" href="dales-check-bed-blanket.html">
+          <img src="assets/img/related-blanket-800.webp" srcset="assets/img/related-blanket-400.webp 400w, assets/img/related-blanket-800.webp 800w" sizes="(min-width: 900px) 25vw, 50vw" width="800" height="800" alt="Dales check bed blanket in Heather" loading="lazy" decoding="async">
+          <span class="card__text"><span class="card__name">Dales check bed blanket</span><span class="card__price">£165</span></span>
+        </a></li>
+        <li><a class="card" href="wool-wash-and-comb.html">
+          <img src="assets/img/related-wool-wash-800.webp" srcset="assets/img/related-wool-wash-400.webp 400w, assets/img/related-wool-wash-800.webp 800w" sizes="(min-width: 900px) 25vw, 50vw" width="800" height="800" alt="Wool wash in an amber bottle with a wooden wool comb" loading="lazy" decoding="async">
+          <span class="card__text"><span class="card__name">Wool wash and comb</span><span class="card__price">£18</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- SEO: links from the product to the guides that answer the questions around it. -->
+    <section class="section journal" aria-labelledby="journal-heading">
+      <h2 class="h2" id="journal-heading">From the mill journal</h2>
+      <ul class="guides" role="list">
+        <li><a href="how-to-wash-a-wool-blanket.html">
+          <span class="guides__title">How to wash a wool blanket without shrinking it</span>
+          <p>The cool-water method we use at the mill, step by step.</p>
+        </a></li>
+        <li><a href="lambswool-or-merino.html">
+          <span class="guides__title">Lambswool or merino: which is warmer?</span>
+          <p>How the two compare for warmth, softness and wear.</p>
+        </a></li>
+        <li><a href="how-a-wool-throw-is-made.html">
+          <span class="guides__title">How a wool throw is made, from fleece to fringe</span>
+          <p>Nine stages and about three weeks, in photographs.</p>
+        </a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="newsletter">
+        <h2>Letters from the mill</h2>
+        <p>New colours and the occasional seconds sale. One email a month.</p>
+        <form action="/newsletter" method="post">
+          <label class="visually-hidden" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul role="list">
+          <li><a href="throws.html">Throws</a></li>
+          <li><a href="blankets.html">Blankets</a></li>
+          <li><a href="cushions.html">Cushions</a></li>
+          <li><a href="scarves.html">Scarves</a></li>
+          <li><a href="gift-cards.html">Gift cards</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Help">
+        <h2>Help</h2>
+        <ul role="list">
+          <li><a href="delivery.html">Delivery</a></li>
+          <li><a href="returns.html">Returns</a></li>
+          <li><a href="journal.html">Care guides</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="The mill">
+        <h2>The mill</h2>
+        <ul role="list">
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="about.html#visit">Visit the mill shop</a></li>
+          <li><a href="repairs.html">Repairs</a></li>
+          <li><a href="trade.html">Trade enquiries</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="logo footer__logo" href="index.html" aria-label="Harrowfell home">Harrowfell</a>
+    <div class="footer__legal">
+      <p>© 2026 Harrowfell Mill Ltd. Registered in England.</p>
+      <ul role="list">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="selvedge" aria-hidden="true"></div>
+  </footer>
+
+  <!-- The buy bar appears once the main button has scrolled out of view. -->
+  <div class="sticky-buy" data-sticky-buy aria-hidden="true">
+    <p class="sticky-buy__name">Fell herringbone throw <span data-sticky-variant>Gorse, Throw</span></p>
+    <button type="button" data-sticky-add tabindex="-1"><span>Add to basket</span><span data-total>£95</span></button>
+  </div>
+
+  <!-- Speed: two small scripts, loaded after the page has been read. -->
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/product.js" defer></script>
+</body>
+</html>

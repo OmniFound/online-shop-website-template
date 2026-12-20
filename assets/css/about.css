@@ -1,0 +1,167 @@
+/* ==========================================================================
+   About page. Loads after site.css.
+   1. First screen   2. In brief   3. Story   4. People   5. How it is made
+   6. Visit   7. Closing band   8. Small screens
+   ========================================================================== */
+
+/* 1. First screen --------------------------------------------------------- */
+
+/* A block of the page colour with the heading and the opening lines, then the mill photo, edge to edge. */
+.masthead__intro { padding-bottom: clamp(1.8rem, 3.4vw, 3.6rem); }
+.masthead__intro .breadcrumb [aria-current] { color: inherit; }
+
+.masthead__title { padding: clamp(0.9rem, 1.6vw, 1.7rem) var(--gutter) 0; }
+
+.masthead__standfirst {
+  max-width: 49ch;
+  margin-top: clamp(1.1rem, 1.9vw, 2rem);
+  padding-inline: var(--gutter);
+  box-sizing: content-box; /* so max-width measures the words, not the gutters */
+  font-size: clamp(1.2rem, 0.85rem + 1.05vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.32;
+  text-wrap: balance;
+}
+
+.masthead__photo { display: block; background: var(--photo); }
+.masthead__photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 20%; }
+
+/* 2. In brief ------------------------------------------------------------- */
+
+.brief__copy { grid-column: 1 / 8; }
+.brief__copy p { max-width: 47ch; margin-top: 1.15rem; }
+.brief__copy .h2 + p { margin-top: clamp(1.5rem, 2.6vw, 2.6rem); }
+.brief__facts { grid-column: 9 / 13; align-self: end; }
+.brief__facts h3 { margin-bottom: 0.6rem; font-size: 1rem; font-weight: 700; }
+.brief__facts .facts > div { grid-template-columns: 8rem 1fr; }
+
+/* 3. Story ---------------------------------------------------------------- */
+
+/* One row for each date: the year on the left, what happened on the right. */
+.timeline { margin-top: clamp(2.2rem, 4.5vw, 4.5rem); }
+.timeline li {
+  display: grid; grid-template-columns: repeat(12, 1fr); column-gap: clamp(1rem, 2vw, 2rem); align-items: start;
+  padding: clamp(1.1rem, 1.8vw, 1.9rem) 0 clamp(1.6rem, 3vw, 3.2rem);
+  border-top: 2px solid var(--peat);
+}
+.timeline time {
+  grid-column: 1 / 8;
+  font-family: var(--font-display); font-weight: 900;
+  font-size: clamp(5.2rem, 13.5vw, 14rem); line-height: 0.78; letter-spacing: -0.012em;
+}
+.timeline__text { grid-column: 8 / 13; padding-top: 0.35rem; }
+.timeline__text p { max-width: 54ch; margin-top: 0.8rem; }
+
+/* 4. People --------------------------------------------------------------- */
+
+.people { padding-top: var(--section); }
+.people__head { align-items: end; padding: 0 var(--gutter) clamp(2rem, 4vw, 4rem); }
+.people__title { grid-column: 1 / 7; }
+.people__title .lead { margin-top: clamp(1rem, 1.8vw, 1.8rem); }
+.people__owner { grid-column: 8 / 13; padding-top: 1rem; border-top: 2px solid var(--peat); }
+
+.person__role { margin-top: 0.4rem; color: var(--peat-soft); }
+.person blockquote { max-width: 40ch; margin-top: 0.8rem; font-size: 1.12em; font-weight: 500; line-height: 1.4; }
+.people__owner blockquote { max-width: 30ch; font-size: clamp(1.25rem, 1.8vw, 1.85rem); line-height: 1.3; }
+
+/* Three photos of the work, edge to edge, each with the person who does it underneath. */
+.makers { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--seam); }
+.maker { background: var(--loom); }
+.maker picture { display: block; overflow: hidden; background: var(--photo); }
+.maker img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.maker--fringe img { object-position: 50% 78%; }
+.maker__text { padding: clamp(1.2rem, 1.8vw, 1.9rem) clamp(1.1rem, 2vw, 2.2rem) clamp(1.6rem, 2.6vw, 2.8rem); }
+
+/* 5. How it is made ------------------------------------------------------- */
+
+.process { margin-top: var(--section); }
+.process__photo { display: block; background: var(--photo); }
+.process__photo img { width: 100%; aspect-ratio: 9 / 4; object-fit: cover; object-position: 50% 88%; }
+.process__body { align-items: end; padding: clamp(3rem, 6vw, 6.5rem) var(--gutter) var(--section); }
+.process__body .h2 { grid-column: 1 / 7; }
+.process__intro { grid-column: 8 / 13; max-width: 46ch; }
+.process__more { grid-column: 1 / -1; justify-self: start; margin-top: clamp(1.8rem, 3.2vw, 3.2rem); font-size: 1.08em; }
+
+/* The step numbers come from the list itself, so the order is in the HTML. */
+.steps {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.5rem, 3vw, 3rem);
+  margin-top: clamp(2.2rem, 4.5vw, 4.5rem);
+  counter-reset: step;
+}
+.steps li { padding-top: 0.9rem; border-top: 2px solid var(--peat); counter-increment: step; }
+.steps li::before {
+  content: counter(step);
+  display: block; margin-bottom: clamp(0.8rem, 1.6vw, 1.6rem);
+  font-family: var(--font-display); font-weight: 900;
+  font-size: clamp(4rem, 7.4vw, 7.6rem); line-height: 0.8;
+}
+.steps p { max-width: 36ch; margin-top: 0.6rem; }
+
+/* 6. Visit ---------------------------------------------------------------- */
+
+/* The heading and details on the left, the shop photo running off the right edge. */
+.visit { grid-template-rows: auto 1fr; row-gap: clamp(1.5rem, 2.6vw, 2.6rem); }
+.visit .h2 { grid-column: 1 / 6; grid-row: 1; }
+.visit__text { grid-column: 1 / 6; grid-row: 2; max-width: 30rem; }
+.visit__text .lead { max-width: 40ch; }
+.visit__photo { grid-column: 6 / 13; grid-row: 1 / 3; display: block; margin-right: calc(var(--gutter) * -1); background: var(--photo); }
+.visit__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
+
+.visit__details { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem clamp(1.5rem, 3.5vw, 3.5rem); margin-top: clamp(1.6rem, 3vw, 3rem); }
+.visit__details h3, .visit__hours caption { margin-bottom: 0.4rem; font-size: 1rem; font-weight: 700; }
+.visit__details address { font-style: normal; }
+.visit__contact a { font-weight: 600; }
+.visit .table-wrap { margin-top: clamp(1.4rem, 2.4vw, 2.2rem); }
+.visit__hours tr:last-child th, .visit__hours tr:last-child td { border-bottom: 1px solid var(--line); }
+
+/* 7. Closing band --------------------------------------------------------- */
+
+.closing { align-items: end; row-gap: 1.8rem; }
+.closing .h2 { grid-column: 1 / 8; font-size: clamp(3.2rem, 9vw, 9.6rem); line-height: 0.84; }
+.closing__actions { grid-column: 9 / 13; }
+.closing__rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; font-size: 0.95rem; font-weight: 500; }
+.closing__buttons { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.1rem; }
+
+/* 8. Small screens -------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  .masthead__photo img { aspect-ratio: 1; object-position: 80% 50%; }
+
+  .brief__copy, .brief__facts { grid-column: 1 / -1; }
+  .brief__facts { margin-top: 2.5rem; }
+  .brief__facts .facts > div { grid-template-columns: 7rem minmax(0, 1fr); }
+  .brief__facts dd { overflow-wrap: anywhere; }
+
+  .timeline time, .timeline__text { grid-column: 1 / -1; }
+  .timeline__text { padding-top: 0.9rem; }
+
+  .people__title, .people__owner { grid-column: 1 / -1; }
+  .people__owner { margin-top: 2rem; }
+  .makers { grid-template-columns: minmax(0, 1fr); }
+  .maker img { aspect-ratio: 4 / 3; }
+
+  .process__photo img { aspect-ratio: 3 / 2; object-position: 50% 50%; }
+  .process__body .h2, .process__intro { grid-column: 1 / -1; }
+  .process__intro { margin-top: 1.2rem; }
+  .process__more { margin-top: 0.4rem; }
+  /* Each step becomes a row: the number on the left, the words on the right. */
+  .steps { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .steps li { display: grid; grid-template-columns: 3.4rem 1fr; column-gap: 0.6rem; padding: 1rem 0 1.4rem; }
+  .steps li::before { grid-row: 1 / 3; margin: 0; font-size: 4rem; }
+  .steps li > * { grid-column: 2; }
+
+  .visit { grid-template-rows: none; }
+  .visit .h2, .visit__text, .visit__photo { grid-column: 1 / -1; grid-row: auto; }
+  .visit__photo { margin-inline: calc(var(--gutter) * -1); }
+  .visit__photo img { height: auto; aspect-ratio: 4 / 3; }
+  .visit__text { max-width: none; }
+  .visit__details { grid-template-columns: minmax(0, 1fr); }
+  .visit__contact h3 { margin-bottom: 0; }
+
+  .closing .h2, .closing__actions { grid-column: 1 / -1; }
+  .closing__buttons { flex-direction: column; }
+
+  /* Links that stand on their own line get room for a thumb. */
+  .process__more a, .split__text .link, .visit__contact a { display: inline-block; padding-block: 0.55rem; }
+}

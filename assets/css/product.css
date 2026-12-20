@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Product page. Loads after site.css.
+   1. Title and photos   2. Buy panel   3. Sections   4. Buy bar   5. Small screens
+   ========================================================================== */
+
+/* 1. Title and photos ----------------------------------------------------- */
+
+/* Edge to edge: title and photos on the left, the buy panel on the right. */
+.product { display: grid; grid-template-columns: minmax(0, 1.62fr) minmax(21rem, 1fr); align-items: start; }
+.product__media { min-width: 0; }
+.product__title { padding: clamp(1rem, 1.8vw, 2rem) 1rem clamp(1.2rem, 2vw, 2.2rem) var(--gutter); }
+
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seam); }
+.gallery__item { overflow: hidden; background: var(--photo); }
+.gallery__item img { width: 100%; height: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.gallery__item--wide { grid-column: 1 / -1; }
+.gallery__item--wide img { aspect-ratio: 3 / 2; }
+
+/* 2. Buy panel ------------------------------------------------------------ */
+
+.buy {
+  position: sticky; top: 0;
+  display: flex; flex-direction: column; gap: 1.3rem;
+  min-height: 100vh; min-height: 100dvh;
+  padding: clamp(1.5rem, 2.6vw, 3rem) var(--gutter) clamp(1.5rem, 2.6vw, 3rem) clamp(1.5rem, 2.8vw, 3.2rem);
+}
+
+.rating { display: flex; align-items: center; gap: 0.6rem; font-size: 0.95rem; font-weight: 500; }
+
+.price { font-family: var(--font-display); font-weight: 800; font-size: clamp(3.2rem, 4.8vw, 5rem); line-height: 0.85; }
+.price small { margin-left: 0.5rem; font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; }
+
+.buy__lead { max-width: 44ch; font-size: 1.06em; }
+
+.buy__form { display: grid; gap: 1.2rem; }
+.option legend { margin-bottom: 0.6rem; font-size: 0.98rem; font-weight: 600; }
+.option legend span { font-weight: 400; }
+
+.shades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+.shade { position: relative; display: block; cursor: pointer; }
+.shade input, .size input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.shade__chip { display: block; aspect-ratio: 5 / 4; border-radius: var(--radius); box-shadow: inset 0 0 0 2px rgba(35, 30, 24, 0.28); }
+.shade__name { display: block; margin-top: 0.4rem; font-size: 0.9rem; font-weight: 500; }
+.shade input:checked + .shade__chip { outline: 3px solid var(--on-tone); outline-offset: 3px; }
+.shade input:focus-visible + .shade__chip { outline: 3px dashed var(--on-tone); outline-offset: 3px; }
+
+.sizes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.size { position: relative; display: block; cursor: pointer; }
+.size__card { display: block; padding: 0.75rem 0.9rem 0.8rem; border: 2px solid currentColor; border-radius: var(--radius); }
+.size__card strong { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.7rem; line-height: 1; }
+.size__card span { font-size: 0.9rem; }
+.size input:checked + .size__card { background: var(--on-tone); border-color: var(--on-tone); color: var(--tone); }
+.size input:focus-visible + .size__card { outline: 3px dashed var(--on-tone); outline-offset: 3px; }
+
+.buy__row { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem; }
+.qty { display: flex; align-items: stretch; border: 2px solid currentColor; border-radius: var(--radius); }
+.qty button { width: 2.6rem; background: none; border: 0; font-size: 1.3rem; cursor: pointer; }
+.qty input { width: 2.2rem; padding: 0; background: none; border: 0; font-weight: 600; text-align: center; -moz-appearance: textfield; appearance: textfield; }
+.qty input::-webkit-outer-spin-button, .qty input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+.add {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1.1rem 1.3rem;
+  background: var(--on-tone); color: var(--tone);
+  border: 0; border-radius: var(--radius);
+  font-size: 1.1rem; font-weight: 700; cursor: pointer;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+.add:hover { filter: brightness(1.12); }
+
+.promises { display: grid; gap: 0.45rem; margin-top: 0.2rem; font-size: 0.95rem; }
+.promises li { display: flex; gap: 0.7rem; }
+.promises li::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin-top: 0.55em; background: currentColor; }
+
+/* 3. Sections ------------------------------------------------------------- */
+
+.describe__copy { grid-column: 1 / 8; }
+.describe__copy p { max-width: 60ch; margin-top: 1.15rem; }
+.describe__copy .h2 + p { margin-top: clamp(1.5rem, 2.6vw, 2.6rem); }
+.describe__facts { grid-column: 9 / 13; align-self: end; }
+.describe__facts h3 { margin-bottom: 0.6rem; font-size: 1rem; font-weight: 700; }
+
+.details__head { grid-column: 1 / 6; position: sticky; top: 2rem; align-self: start; }
+.details__list { grid-column: 6 / 13; }
+
+.reviews__summary { grid-column: 1 / 6; }
+.bars { display: grid; gap: 0.5rem; max-width: 26rem; margin-top: clamp(1.5rem, 3vw, 3rem); }
+.bars li { display: grid; grid-template-columns: 3.8rem 1fr 2.2rem; align-items: center; gap: 0.8rem; font-size: 0.92rem; }
+.bars li span:last-child { text-align: right; }
+.bar { height: 0.6rem; background: rgba(35, 30, 24, 0.12); }
+.bar i { display: block; width: var(--pct); height: 100%; background: var(--peat); }
+.reviews__more { margin-top: 1.6rem; }
+
+.reviews__list { grid-column: 7 / 13; }
+.review { padding: 1.6rem 0; border-top: 1px solid var(--line); }
+.review:first-child { padding-top: 0; border-top: 0; }
+.review h3 { margin: 0.5rem 0 0.4rem; font-size: 1.15em; font-weight: 700; }
+.review footer { margin-top: 0.8rem; font-size: 0.9rem; color: var(--peat-soft); }
+
+.related .h2 { padding: 0 var(--gutter) clamp(1.5rem, 3vw, 3rem); }
+
+/* 4. Buy bar -------------------------------------------------------------- */
+
+.sticky-buy {
+  position: fixed; inset: auto 0 0 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.7rem var(--gutter);
+  background: var(--peat); color: var(--fleece);
+  transform: translateY(110%); transition: transform 0.35s ease;
+}
+.sticky-buy.is-visible { transform: none; }
+.sticky-buy__name { font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1; }
+.sticky-buy__name span { display: block; margin-top: 0.15rem; font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; opacity: 0.8; }
+.sticky-buy button {
+  display: flex; gap: 1.2rem; padding: 0.85rem 1.2rem;
+  background: var(--tone); color: var(--on-tone);
+  border: 0; border-radius: var(--radius); font-weight: 700; cursor: pointer; white-space: nowrap;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .add, .sticky-buy, .sticky-buy button { transition: none; }
+}
+
+/* 5. Small screens -------------------------------------------------------- */
+
+@media (max-width: 899px) {
+  .product { grid-template-columns: minmax(0, 1fr); }
+
+  /* The photos become a row you swipe. The next one peeks in so it is clear there are more. */
+  .gallery { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .gallery::-webkit-scrollbar { display: none; }
+  .gallery__item { flex: 0 0 82vw; scroll-snap-align: start; }
+  .gallery__item img, .gallery__item--wide img { aspect-ratio: 4 / 5; }
+
+  .buy { position: static; min-height: 0; padding: 1.6rem var(--gutter) 2rem; }
+
+  .describe__copy, .describe__facts, .details__head, .details__list, .reviews__summary, .reviews__list { grid-column: 1 / -1; }
+  .describe__facts { margin-top: 2.5rem; }
+  .details__head { position: static; margin-bottom: 1.8rem; }
+  .reviews__list { margin-top: 2.5rem; }
+
+  .sticky-buy { padding-block: 0.6rem; }
+  .sticky-buy__name { min-width: 0; font-size: 1.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sticky-buy__name span { overflow: hidden; text-overflow: ellipsis; }
+  .sticky-buy button { padding: 0.8rem 1rem; }
+}

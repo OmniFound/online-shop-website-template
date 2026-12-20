@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en-GB" data-tone="gorse">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: the title names the shop, then what it sells and where it comes from. Keep it under about 60 characters. -->
+  <title>Harrowfell | British Wool Throws and Blankets from Yorkshire</title>
+
+  <!-- SEO: the description says who the shop is, what it sells and one reason to buy here. About 150 characters. -->
+  <meta name="description" content="Harrowfell is a family-run mill in the Yorkshire Dales, weaving British wool throws, blankets, cushions and scarves since 1887. Free UK delivery over £60.">
+
+  <!-- SEO: one address for the home page, so links to it with tracking codes or without the final slash all count as one. -->
+  <link rel="canonical" href="https://harrowfell.example/">
+
+  <!-- SEO: lets Google and AI answers show the large photo and a full text snippet. -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <!-- Sharing cards for social and messaging apps. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Harrowfell">
+  <meta property="og:title" content="Harrowfell | British Wool Throws and Blankets from Yorkshire">
+  <meta property="og:description" content="A family-run mill in the Yorkshire Dales, weaving British wool throws, blankets, cushions and scarves since 1887.">
+  <meta property="og:url" content="https://harrowfell.example/">
+  <meta property="og:image" content="https://harrowfell.example/assets/img/home-hero-1536.webp">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Four Harrowfell throws pegged on a washing line in a Dales field, with a stone barn behind">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#EDE7D9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e2b21c'/%3E%3Cpath d='M11 6.5v19M21 6.5v19M11 16h10' fill='none' stroke='%23231e18' stroke-width='5'/%3E%3C/svg%3E">
+
+  <!-- Speed: the washing line photo is the largest thing on the first screen, so the browser is told to fetch it first. -->
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+        imagesrcset="assets/img/home-hero-768.avif 768w, assets/img/home-hero-1536.avif 1536w"
+        imagesizes="(min-width: 900px) 63vw, 100vw">
+
+  <!-- Speed: the fonts are files of this site, so no other server is asked. The main two are fetched early. font-display: swap shows text straight away. -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/big-shoulders-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <!--
+    SEO: structured data. The home page is where the business describes itself: its name, address,
+    phone, founding date and returns policy, plus the name of the website and the mill shop's hours.
+    Every fact matches what is visible on the page. The phone number is the same one, written
+    with the country code. Swap the logo and the sameAs addresses for your own, and list only
+    profiles that belong to the business.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "OnlineStore",
+        "@id": "https://harrowfell.example/#organisation",
+        "name": "Harrowfell",
+        "legalName": "Harrowfell Mill Ltd",
+        "url": "https://harrowfell.example/",
+        "logo": "https://harrowfell.example/assets/img/harrowfell-logo.png",
+        "image": "https://harrowfell.example/assets/img/home-hero-1536.webp",
+        "description": "Harrowfell is a family-run wool mill in the Yorkshire Dales. It has woven throws, blankets, cushions and scarves from British wool since 1887 and sells them direct, online and from the mill shop.",
+        "foundingDate": "1887",
+        "founder": { "@type": "Person", "name": "Josiah Aldred" },
+        "numberOfEmployees": { "@type": "QuantitativeValue", "value": 24 },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Harrowfell Mill, Mill Lane",
+          "addressLocality": "Harrowfell",
+          "addressRegion": "North Yorkshire",
+          "addressCountry": "GB"
+        },
+        "telephone": "+44 1632 960123",
+        "email": "hello@harrowfell.example",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "@id": "https://harrowfell.example/#returns",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 60,
+          "returnMethod": "https://schema.org/ReturnByMail",
+          "returnFees": "https://schema.org/FreeReturn"
+        },
+        "sameAs": [
+          "https://photos.example/harrowfell",
+          "https://video.example/harrowfell"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://harrowfell.example/#website",
+        "name": "Harrowfell",
+        "url": "https://harrowfell.example/",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://harrowfell.example/#organisation" }
+      },
+      {
+        "@type": "Store",
+        "@id": "https://harrowfell.example/the-mill#mill-shop",
+        "name": "Harrowfell mill shop",
+        "url": "https://harrowfell.example/the-mill#visit",
+        "image": "https://harrowfell.example/assets/img/mill-exterior-1536.webp",
+        "parentOrganization": { "@id": "https://harrowfell.example/#organisation" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Harrowfell Mill, Mill Lane",
+          "addressLocality": "Harrowfell",
+          "addressRegion": "North Yorkshire",
+          "addressCountry": "GB"
+        },
+        "telephone": "+44 1632 960123",
+        "email": "hello@harrowfell.example",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:00",
+            "closes": "16:00"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the main content</a>
+
+  <!-- One star shape, reused everywhere a rating is shown. -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.8z"/></symbol>
+  </svg>
+
+  <div class="selvedge" aria-hidden="true"></div>
+
+  <div class="ticker" role="region" aria-label="Shop notices">
+    <div class="ticker__track">
+      <p class="ticker__group">
+        <span>Free UK delivery on orders over £60</span>
+        <span>60 days to change your mind</span>
+        <span>Woven in Yorkshire since 1887</span>
+        <span>Repairs at the mill for as long as you own it</span>
+      </p>
+      <p class="ticker__group" aria-hidden="true">
+        <span>Free UK delivery on orders over £60</span>
+        <span>60 days to change your mind</span>
+        <span>Woven in Yorkshire since 1887</span>
+        <span>Repairs at the mill for as long as you own it</span>
+      </p>
+    </div>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Harrowfell home">Harrowfell</a>
+
+    <!-- SEO: plain text links to the main collections, in the HTML, on every page. -->
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul role="list">
+        <li><a href="throws.html">Throws</a></li>
+        <li><a href="blankets.html">Blankets</a></li>
+        <li><a href="cushions.html">Cushions</a></li>
+        <li><a href="scarves.html">Scarves</a></li>
+        <li><a href="about.html">The mill</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__tools">
+      <a class="header__tool header__tool--wide" href="search.html">Search</a>
+      <a class="header__tool header__tool--wide" href="account.html">Account</a>
+      <a class="header__tool" href="basket.html">Basket (<span data-basket-count>0</span>)</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!--
+      The first screen answers two questions: what does this shop sell, and why buy it here.
+      Nothing on it moves or fades in, so the heading and the photo show as soon as they arrive.
+    -->
+    <section class="hero tone" aria-labelledby="hero-heading">
+      <!-- SEO: one H1, and it says what the shop sells and where it is made. -->
+      <h1 class="hero__title h1" id="hero-heading">Wool throws and blankets woven in Yorkshire</h1>
+
+      <div class="hero__intro">
+        <!-- SEO: the first sentence on the site says who the business is, where, since when and how it sells. AI answers lift this line. -->
+        <p class="hero__lead">Harrowfell is a family-run mill in the Yorkshire Dales that has woven British wool since 1887 and sells everything it makes direct, online and from the mill shop.</p>
+
+        <!-- SEO: two real links, each with words that say where it goes. -->
+        <p class="hero__actions">
+          <a class="button" href="throws.html">Shop throws</a>
+          <a class="button button--ghost" href="about.html">See the mill</a>
+        </p>
+
+        <a class="hero__rating" href="#reviews">
+          <span class="stars" aria-hidden="true">
+            <svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+          </span>
+          <span>4.8 out of 5 from 2,140 reviews</span>
+        </a>
+      </div>
+
+      <!--
+        Images: real width and height on every image so nothing jumps while loading,
+        modern formats first, alt text that says what is in the picture.
+        This one loads straight away. Every image below it waits until it is near the screen.
+      -->
+      <div class="hero__photo">
+        <picture>
+          <source type="image/avif" srcset="assets/img/home-hero-768.avif 768w, assets/img/home-hero-1536.avif 1536w" sizes="(min-width: 900px) 63vw, 100vw">
+          <source type="image/webp" srcset="assets/img/home-hero-768.webp 768w, assets/img/home-hero-1536.webp 1536w" sizes="(min-width: 900px) 63vw, 100vw">
+          <img src="assets/img/home-hero-1536.webp" width="1536" height="1024" alt="Four Harrowfell throws in yellow, green, blue and mauve pegged on a washing line in a Dales field, with a stone barn behind" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+    </section>
+
+    <!--
+      SEO: the four ranges, each one link with the range name in plain words.
+      These links tell search engines which pages are the main shelves of the shop.
+    -->
+    <section class="ranges" aria-labelledby="ranges-heading">
+      <div class="lede pad">
+        <h2 class="h2" id="ranges-heading">Shop by type</h2>
+        <p>Four ranges, each one woven at the mill from British wool.</p>
+      </div>
+      <ul class="ranges__list" role="list">
+        <li><a class="range" href="throws.html">
+          <span class="range__photo range__photo--top">
+            <picture>
+              <source type="image/avif" srcset="assets/img/throw-stack-640.avif 640w, assets/img/throw-stack-1024.avif 1024w" sizes="(min-width: 900px) 23vw, 36vw">
+              <source type="image/webp" srcset="assets/img/throw-stack-640.webp 640w, assets/img/throw-stack-1024.webp 1024w" sizes="(min-width: 900px) 23vw, 36vw">
+              <img src="assets/img/throw-stack-1024.webp" width="1024" height="1536" alt="Four folded wool throws stacked on a wooden stool" loading="lazy" decoding="async">
+            </picture>
+          </span>
+          <span class="range__text">
+            <span class="range__name">Throws</span>
+            <span class="range__about">Wool throws for the sofa or the foot of the bed.</span>
+            <span class="range__count">14 products</span>
+          </span>
+        </a></li>
+        <li><a class="range" href="blankets.html">
+          <span class="range__photo">
+            <picture>
+              <source type="image/avif" srcset="assets/img/related-blanket-400.avif 400w, assets/img/related-blanket-800.avif 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <source type="image/webp" srcset="assets/img/related-blanket-400.webp 400w, assets/img/related-blanket-800.webp 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <img src="assets/img/related-blanket-800.webp" width="800" height="800" alt="A folded wool bed blanket in a mauve and cream check" loading="lazy" decoding="async">
+            </picture>
+          </span>
+          <span class="range__text">
+            <span class="range__name">Blankets</span>
+            <span class="range__about">Wool blankets, heavier and wider, made for the bed.</span>
+            <span class="range__count">6 products</span>
+          </span>
+        </a></li>
+        <li><a class="range" href="cushions.html">
+          <span class="range__photo">
+            <picture>
+              <source type="image/avif" srcset="assets/img/related-cushion-400.avif 400w, assets/img/related-cushion-800.avif 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <source type="image/webp" srcset="assets/img/related-cushion-400.webp 400w, assets/img/related-cushion-800.webp 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <img src="assets/img/related-cushion-800.webp" width="800" height="800" alt="A square wool cushion in a green herringbone weave" loading="lazy" decoding="async">
+            </picture>
+          </span>
+          <span class="range__text">
+            <span class="range__name">Cushions</span>
+            <span class="range__about">Wool cushions in the same weaves as the throws.</span>
+            <span class="range__count">6 products</span>
+          </span>
+        </a></li>
+        <li><a class="range" href="scarves.html">
+          <span class="range__photo">
+            <picture>
+              <source type="image/avif" srcset="assets/img/related-scarf-400.avif 400w, assets/img/related-scarf-800.avif 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <source type="image/webp" srcset="assets/img/related-scarf-400.webp 400w, assets/img/related-scarf-800.webp 800w" sizes="(min-width: 900px) 23vw, 36vw">
+              <img src="assets/img/related-scarf-800.webp" width="800" height="800" alt="A lambswool scarf in a blue-grey herringbone weave with a twisted fringe" loading="lazy" decoding="async">
+            </picture>
+          </span>
+          <span class="range__text">
+            <span class="range__name">Scarves</span>
+            <span class="range__about">Lambswool scarves, fringed at both ends.</span>
+            <span class="range__count">5 products</span>
+          </span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!--
+      SEO: links from the home page straight to single products, with the product name as the link text.
+      The home page is the strongest page on most sites, so what it links to gets found first.
+    -->
+    <section class="bestsellers" aria-labelledby="bestsellers-heading">
+      <div class="lede pad">
+        <h2 class="h2" id="bestsellers-heading">Best sellers</h2>
+        <p>What people ordered most over the last three months. <a class="link" href="throws.html">See all throws</a></p>
+      </div>
+      <ul class="cards" role="list">
+        <li><a class="card card--tall" href="fell-herringbone-throw.html">
+          <picture>
+            <source type="image/avif" srcset="assets/img/throw-gorse-640.avif 640w, assets/img/throw-gorse-1024.avif 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <source type="image/webp" srcset="assets/img/throw-gorse-640.webp 640w, assets/img/throw-gorse-1024.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <img src="assets/img/throw-gorse-1024.webp" width="1024" height="1536" alt="Fell herringbone throw in Gorse, folded, with a twisted fringe" loading="lazy" decoding="async">
+          </picture>
+          <span class="card__text"><span class="card__name">Fell herringbone throw in Gorse</span><span class="card__price">£95</span></span>
+          <span class="card__rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> 4.8 from 212 reviews</span>
+        </a></li>
+        <li><a class="card card--tall" href="moor-stripe-throw.html">
+          <picture>
+            <source type="image/avif" srcset="assets/img/moor-stripe-throw-tarn-640.avif 640w, assets/img/moor-stripe-throw-tarn-1024.avif 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <source type="image/webp" srcset="assets/img/moor-stripe-throw-tarn-640.webp 640w, assets/img/moor-stripe-throw-tarn-1024.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <img src="assets/img/moor-stripe-throw-tarn-1024.webp" width="1024" height="1536" alt="Moor stripe throw in Tarn, folded, with broad blue and cream stripes" loading="lazy" decoding="async">
+          </picture>
+          <span class="card__text"><span class="card__name">Moor stripe throw in Tarn</span><span class="card__price">£110</span></span>
+          <span class="card__rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> 4.7 from 96 reviews</span>
+        </a></li>
+        <li><a class="card card--tall" href="dales-check-throw.html">
+          <picture>
+            <source type="image/avif" srcset="assets/img/dales-check-throw-heather-640.avif 640w, assets/img/dales-check-throw-heather-1024.avif 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <source type="image/webp" srcset="assets/img/dales-check-throw-heather-640.webp 640w, assets/img/dales-check-throw-heather-1024.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw">
+            <img src="assets/img/dales-check-throw-heather-1024.webp" width="1024" height="1536" alt="Dales check throw in Heather, folded, with large mauve and cream checks" loading="lazy" decoding="async">
+          </picture>
+          <span class="card__text"><span class="card__name">Dales check throw in Heather</span><span class="card__price">£120</span></span>
+          <span class="card__rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> 4.9 from 64 reviews</span>
+        </a></li>
+        <li><a class="card card--tall" href="fell-herringbone-cushion.html">
+          <picture>
+            <source type="image/avif" srcset="assets/img/related-cushion-400.avif 400w, assets/img/related-cushion-800.avif 800w" sizes="(min-width: 900px) 25vw, 50vw">
+            <source type="image/webp" srcset="assets/img/related-cushion-400.webp 400w, assets/img/related-cushion-800.webp 800w" sizes="(min-width: 900px) 25vw, 50vw">
+            <img src="assets/img/related-cushion-800.webp" width="800" height="800" alt="Fell herringbone cushion in Moss" loading="lazy" decoding="async">
+          </picture>
+          <span class="card__text"><span class="card__name">Fell herringbone cushion</span><span class="card__price">£48</span></span>
+          <span class="card__rating"><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> 4.8 from 131 reviews</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!--
+      SEO: who the business is, in full sentences, then the same facts as a list.
+      When someone asks a search engine or an AI assistant about the company, this is the passage it draws on.
+    -->
+    <section class="section cols about" aria-labelledby="about-heading">
+      <div class="about__head">
+        <h2 class="h2" id="about-heading">About Harrowfell</h2>
+      </div>
+      <div class="about__body">
+        <p class="lead">Harrowfell is a family-run wool mill in the village of Harrowfell in the Yorkshire Dales, North Yorkshire. Josiah Aldred founded it in 1887. Ruth Aldred, the fourth generation of the family, runs it today with a team of 24.</p>
+        <p>We weave throws, blankets, cushions and scarves from British wool, and our lambswool is spun in Bradford. Everything is sold direct from the mill, online and in the mill shop. If something we made wears thin, we mend it free for as long as you own it.</p>
+
+        <h3>Key facts</h3>
+        <dl class="facts">
+          <div><dt>Founded</dt><dd>1887, by Josiah Aldred</dd></div>
+          <div><dt>Where</dt><dd>Harrowfell, Yorkshire Dales, North Yorkshire</dd></div>
+          <div><dt>Owned by</dt><dd>The Aldred family. Run by Ruth Aldred, fourth generation</dd></div>
+          <div><dt>What we make</dt><dd>Throws, blankets, cushions and scarves in British wool</dd></div>
+          <div><dt>Delivery</dt><dd>Free in the UK on orders over £60, within 2 working days</dd></div>
+          <div><dt>Returns</dt><dd>60 days, free in the UK</dd></div>
+          <div><dt>Contact</dt><dd><a href="tel:+441632960123">01632 960 123</a> or <a href="mailto:hello@harrowfell.example">hello@harrowfell.example</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="split split--flip" aria-labelledby="people-heading">
+      <div class="split__image">
+        <picture>
+          <source type="image/avif" srcset="assets/img/mill-loom-640.avif 640w, assets/img/mill-loom-1024.avif 1024w" sizes="(min-width: 900px) 50vw, 100vw">
+          <source type="image/webp" srcset="assets/img/mill-loom-640.webp 640w, assets/img/mill-loom-1024.webp 1024w" sizes="(min-width: 900px) 50vw, 100vw">
+          <img src="assets/img/mill-loom-1024.webp" width="1024" height="1536" alt="A weaver's hands setting the warp threads on a loom at the Harrowfell mill" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="split__text tone">
+        <h2 class="split__statement reveal" id="people-heading">Every piece is woven by people you can come and meet.</h2>
+        <p class="reveal">Alan Metcalfe, our head weaver, has been at the mill for 31 years. Sheila Dinsdale, who runs the finishing room, has been here for 38. Imran Hussain has dyed our yarn for 12.</p>
+        <!-- SEO: a link in the body copy to the page about the business, with words that say where it goes. -->
+        <p class="reveal"><a class="link" href="about.html">Read the story of the mill</a></p>
+      </div>
+    </section>
+
+    <!-- SEO: the shop-wide rating and real quotes, with names, towns and dates, written into the page. -->
+    <section class="section section--loom cols proof" id="reviews" aria-labelledby="proof-heading">
+      <div class="proof__summary">
+        <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+        <h2 class="proof__title" id="proof-heading"><span class="proof__score">4.8</span> out of 5 from 2,140 reviews</h2>
+        <p>Every review comes from a real order, and we publish the low scores along with the high ones.</p>
+        <p><a class="link" href="reviews.html">Read all 2,140 reviews</a></p>
+      </div>
+      <div class="proof__quotes">
+        <figure class="quote quote--first">
+          <blockquote><p>This is the third blanket we have bought from the mill. The first is eleven years old and still on our bed.</p></blockquote>
+          <figcaption>Margaret T., Skipton. <time datetime="2026-11-28">28 November 2026</time></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>Ordered on Monday and it was on the sofa by Wednesday. The colour is just as the photos show.</p></blockquote>
+          <figcaption>Owen P., Cardiff. <time datetime="2026-12-06">6 December 2026</time></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>A moth got to my scarf. I posted it to the mill and it came back mended, with no bill.</p></blockquote>
+          <figcaption>Aisha K., Glasgow. <time datetime="2026-11-19">19 November 2026</time></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SEO: links from the home page to the guides that answer the questions buyers ask before they order. -->
+    <section class="section journal" aria-labelledby="journal-heading">
+      <div class="lede">
+        <h2 class="h2" id="journal-heading">From the mill journal</h2>
+        <p>Guides written at the mill by the people who make the cloth. <a class="link" href="journal.html">Read the journal</a></p>
+      </div>
+      <ul class="guides" role="list">
+        <li><a href="how-to-wash-a-wool-blanket.html">
+          <span class="guides__title">How to wash a wool blanket without shrinking it</span>
+          <p>The cool-water method we use at the mill, step by step.</p>
+        </a></li>
+        <li><a href="lambswool-or-merino.html">
+          <span class="guides__title">Lambswool or merino: which is warmer?</span>
+          <p>How the two compare for warmth, softness and wear.</p>
+        </a></li>
+        <li><a href="how-a-wool-throw-is-made.html">
+          <span class="guides__title">How a wool throw is made, from fleece to fringe</span>
+          <p>Nine stages and about three weeks, in photographs.</p>
+        </a></li>
+      </ul>
+    </section>
+
+    <!--
+      SEO: the address, opening hours, phone number and email as real text, not a picture or a map alone.
+      They match the structured data at the top of the page, and should match everywhere else the mill is listed.
+    -->
+    <section class="visit" id="visit" aria-labelledby="visit-heading">
+      <div class="visit__photo">
+        <picture>
+          <source type="image/avif" srcset="assets/img/mill-exterior-768.avif 768w, assets/img/mill-exterior-1536.avif 1536w" sizes="(min-width: 900px) 60vw, 100vw">
+          <source type="image/webp" srcset="assets/img/mill-exterior-768.webp 768w, assets/img/mill-exterior-1536.webp 1536w" sizes="(min-width: 900px) 60vw, 100vw">
+          <img src="assets/img/mill-exterior-1536.webp" width="1536" height="1024" alt="The stone Harrowfell mill beside a river in a Dales valley, with a small stone bridge and the fell behind" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="visit__text">
+        <h2 class="h2" id="visit-heading">Visit the mill shop or call us</h2>
+        <div class="visit__list">
+          <div>
+            <h3>Where to find us</h3>
+            <address>Harrowfell Mill, Mill Lane,<br>Harrowfell, North Yorkshire</address>
+          </div>
+          <div>
+            <h3>Mill shop opening hours</h3>
+            <p>Monday to Saturday, 10am to 4pm.<br>Closed on Sunday.</p>
+          </div>
+          <div>
+            <h3>Phone and email</h3>
+            <p><a class="visit__phone" href="tel:+441632960123">01632 960 123</a></p>
+            <p><a href="mailto:hello@harrowfell.example">hello@harrowfell.example</a></p>
+          </div>
+        </div>
+        <p class="visit__more"><a class="link" href="about.html#visit">How to get to the mill</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="newsletter">
+        <h2>Letters from the mill</h2>
+        <p>New colours and the occasional seconds sale. One email a month.</p>
+        <form action="/newsletter" method="post">
+          <label class="visually-hidden" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul role="list">
+          <li><a href="throws.html">Throws</a></li>
+          <li><a href="blankets.html">Blankets</a></li>
+          <li><a href="cushions.html">Cushions</a></li>
+          <li><a href="scarves.html">Scarves</a></li>
+          <li><a href="gift-cards.html">Gift cards</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Help">
+        <h2>Help</h2>
+        <ul role="list">
+          <li><a href="delivery.html">Delivery</a></li>
+          <li><a href="returns.html">Returns</a></li>
+          <li><a href="journal.html">Care guides</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="The mill">
+        <h2>The mill</h2>
+        <ul role="list">
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="about.html#visit">Visit the mill shop</a></li>
+          <li><a href="repairs.html">Repairs</a></li>
+          <li><a href="trade.html">Trade enquiries</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="logo footer__logo" href="index.html" aria-label="Harrowfell home">Harrowfell</a>
+    <div class="footer__legal">
+      <p>© 2026 Harrowfell Mill Ltd. Registered in England.</p>
+      <ul role="list">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="selvedge" aria-hidden="true"></div>
+  </footer>
+
+  <!-- Speed: one small script, loaded after the page has been read. -->
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
